@@ -11,9 +11,9 @@
     "uptimeMonth": "96.54%",
     "uptimeYear": "99.65%",
     "time": 123,
-    "timeDay": 90,
-    "timeWeek": 90,
-    "timeMonth": 118,
+    "timeDay": 95,
+    "timeWeek": 92,
+    "timeMonth": 119,
     "timeYear": 104,
     "dailyMinutesDown": {
       "2026-04-11": 82,
@@ -38,9 +38,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 214,
-    "timeDay": 182,
-    "timeWeek": 162,
-    "timeMonth": 199,
+    "timeDay": 159,
+    "timeWeek": 151,
+    "timeMonth": 193,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-03-18": 60
@@ -58,13 +58,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 289,
-    "timeDay": 511,
-    "timeWeek": 345,
-    "timeMonth": 289,
+    "timeDay": 537,
+    "timeWeek": 353,
+    "timeMonth": 299,
     "timeYear": 279,
-    "dailyMinutesDown": {
-      "2025-12-17": 58
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Broken Site",
